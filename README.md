@@ -1,1 +1,1 @@
-# deponame
+# e-ticaret-analiz-platformu
